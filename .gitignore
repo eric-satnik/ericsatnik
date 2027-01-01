@@ -1,0 +1,19 @@
+# Never commit secrets, local tooling state, build outputs, or raw media exports
+.env
+.env.*
+.wrangler/
+node_modules/
+dist/
+output/
+cache/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Keep large raw audio exports out of git
+*.wav
+*.flac
+*.aiff
+*.mp3
+*.m4a
